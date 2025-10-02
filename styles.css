@@ -1,0 +1,111 @@
+.heading1 { 
+    font-size: 32px; color: blue; 
+}
+
+.heading2 { 
+    font-weight: bold; text-align: center; 
+}
+
+.para-red { 
+    color: red; 
+}
+
+.para-large { 
+    font-size: 20px; line-height: 1.5; 
+}
+
+.para-uppercase { 
+    text-transform: uppercase; 
+}
+
+.para-spacing { 
+    letter-spacing: 2px; 
+}
+
+.para-italic { 
+    font-style: italic; 
+}
+
+.highlight { 
+    background-color: yellow; 
+}
+
+.div-padding { 
+    padding: 20px; background-color: lightgray; 
+}
+
+.div-border { 
+    margin: 30px; border: 2px solid black; 
+}
+
+.link { 
+    color: green; text-decoration: none; 
+}
+
+.btn { 
+    background-color: blue; color: white; 
+}
+
+.list-padding { 
+    padding: 10px; 
+}
+
+.list-square { 
+    list-style-type: square; 
+}
+
+.list-large { 
+    font-size: 18px; 
+}
+
+.ol-indent { 
+    margin-left: 20px; 
+}
+
+.ol-bold { 
+    font-weight: bold; 
+}
+
+.ol-purple { 
+    color: purple; 
+}
+
+.circle-img { 
+    width: 150px; border-radius: 50%; 
+}
+
+.th-gray {
+     background-color: gray; 
+}
+
+.th-padding { 
+    padding: 10px; 
+}
+
+.td-border { 
+    border: 1px solid black; 
+}
+
+.td-center { 
+    text-align: center; 
+}
+
+.section { 
+    background-color: lightblue; padding: 20px; 
+}
+
+.article { 
+    margin: 40px auto; text-align: justify; 
+}
+
+.form { 
+    margin-top: 20px; padding: 10px; 
+}
+
+.input-text { 
+    border: 1px solid blue; 
+}
+
+.footer { 
+    font-size: 14px; text-align: center; 
+}
